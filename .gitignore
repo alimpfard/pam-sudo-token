@@ -4,3 +4,4 @@ sudo-token
 *.pkg.tar.*
 pkg/
 src/
+PKGBUILD
